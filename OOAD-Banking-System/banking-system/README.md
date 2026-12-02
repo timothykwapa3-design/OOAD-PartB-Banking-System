@@ -30,7 +30,6 @@ The first run creates `bank.db` in the project working directory.
 - `src/test`: integration test.
 
 
-## GitHub Codespaces
-Codespaces can build and run tests in a terminal, but displaying a JavaFX desktop GUI generally requires a graphical desktop/X11 or remote desktop setup. The easiest approach is to use Codespaces for Git, code and tests and run the JavaFX GUI locally in VS Code or IntelliJ with JDK 21 and Maven. Push commits to GitHub for assessment.
+
 
 
